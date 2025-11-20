@@ -1,0 +1,73 @@
+body {
+  background-color: #fff6e9;
+  font-family: 'Poppins';
+  font-size: 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-botoes {
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.nav-botoes button {
+  background-color: #dbc7ab;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #584b38;
+  border-radius: 8px;
+}
+
+.calendar-grid {
+  background-color: white;
+  border: 1px solid #c0b0b0;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 30px;
+  text-align: center;
+}
+
+.weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+}
+
+.date-button,
+.date-button-previous {
+  border: 1px solid #c0b0b0;
+  border-radius: 8px;
+  display: flex;
+  padding: 1rem 3rem;
+  text-align: center;
+}
+
+.date-button {
+  background-color: #ffffff;
+}
+
+.date-button-previous {
+  background-color: #f8f8f8;
+  opacity: 0.5;
+  color: #c0b0b0;
+}
+
+.today{
+  background-color: #584b38;
+  color: white;
+  font-weight: bold;
+  border: 2px solid #584b38;
+}
